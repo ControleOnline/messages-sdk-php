@@ -1,0 +1,15 @@
+{
+  "version": "1.0.1",
+  "rc": 1,
+  "branch": "rc/1.0.1-rc.1",
+  "baseMaster": "9853ea4dd51a3269037145e15849e5f422471941",
+  "baseTag": "v1.0.0",
+  "tasks": [
+    1828
+  ],
+  "taskRepository": "ControleOnline/app-community",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/messages-sdk-php": "20b18c2ec276983625033e7a49460173be183a14"
+  }
+}
