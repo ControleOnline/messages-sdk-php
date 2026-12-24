@@ -1,15 +1,21 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "rc": 1,
-  "branch": "rc/1.0.1-rc.1",
-  "baseMaster": "9853ea4dd51a3269037145e15849e5f422471941",
-  "baseTag": "v1.0.0",
+  "branch": "rc/1.0.2-rc.1",
+  "baseMaster": "aecfab5953ac05da252c6106bd7608f71a7dc3b3",
+  "baseTag": "v1.0.1",
   "tasks": [
-    1828
+    12
   ],
-  "taskRepository": "ControleOnline/app-community",
+  "taskRepository": "ControleOnline/messages-sdk-php",
   "frozen": true,
   "repositories": {
-    "ControleOnline/messages-sdk-php": "20b18c2ec276983625033e7a49460173be183a14"
+    "ControleOnline/messages-sdk-php": "8cbc0d24bd2f4f6db3b647f9f0ab1d47e2c07192"
+  },
+  "sources": {
+    "task-12": "17d5f72e90f6e24183309e7e2d9f37a82f13e7b4"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
   }
 }
